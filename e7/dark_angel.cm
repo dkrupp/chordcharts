@@ -3,19 +3,19 @@ tempo: 129
 
 #i x2
 G#m.. B.. E.. C#.. G#m.. B.. E.. C#m..
-:_C# _ _F#D# _#C _BC# _B 
-synth1
+:_D# _ _F#D# _#C _BC# _B 
+synth1 (lead only)
 
 #v x3
 G#m.. B.. E.. C#.. G#m.. B.. E.. C#m..
 :1,2 no synth
 3:_F#D#F# _D# _C#BC#B _C#BG#F# _G#
-synth2
+synth2 (lead only)
 
 #c x3
 A.. F#m.. E.. C#m..
-:_A _C# _B _C#
-synth
+:_A _F# _B _C#+1
+synth (lead only)
 
 #v x4
 :1 synth1
@@ -42,4 +42,4 @@ no synth
 #c x3
 
 #v x4
-synth1
+synth1 (first 2 repeat only)
